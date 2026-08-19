@@ -1,0 +1,39 @@
+create a flutter project named "ReadyAlert"
+Use Postgresql with drizzle (Neon)
+
+users:
+1. Host - Create group,create account for users , assign Leaders and members(volunteers), Can Edit, view delete: users and groups
+2. leader - View team, send alerts
+3. Volunteer - view alerts
+
+Users Can: All users can customize their information, and can change their password
+
+UI: Should Include smooth transition/animations, 
+
+below is the doument of this:
+
+BACKGROUND OF THE STUDY
+The Philippines is one of the most disaster-prone countries in the world because of its location along the Pacific Ring of Fire, where several active tectonic plates converge. This geographical setting makes the country highly vulnerable to earthquakes, which can occur without warning and pose significant risks to lives, property, and infrastructure. According to the Philippine Institute of Volcanology and Seismology (PHIVOLCS), the country experiences an average of about 20 recorded earthquakes each day, although most are too weak to be felt (Department of Education [DepEd], 2022). Since earthquakes cannot be predicted, disaster preparedness and effective communication are essential in reducing risks and ensuring public safety.
+Schools are among the institutions that must maintain a high level of disaster preparedness because they accommodate large numbers of students, teachers, and staff every day. Student volunteer organizations, such as the Red Cross Youth (RCY) and the Boy Scouts, play an important role in supporting disaster risk reduction activities and assisting during emergencies. Likewise, the Department of Science and Technology (DOST) and PHIVOLCS continue to encourage science-based disaster preparedness initiatives to improve resilience and emergency response in schools (DOST & PHIVOLCS, 2025).
+One challenge during earthquake emergencies is that not all youth volunteers immediately become aware that an earthquake has occurred, especially when the shaking is weak or mild. Some volunteers may not feel the tremor because they are engaged in school activities, are located in different areas of the campus, or are less sensitive to ground movement. As a result, they may remain unaware of the situation while other volunteers have already begun responding. Delayed awareness can reduce the efficiency of communication and coordination during emergencies, highlighting the need for a system that can quickly notify all concerned volunteers once an earthquake is experienced. Studies have shown that timely communication plays an important role in improving disaster preparedness and emergency response among students and school communities (Haresco & San Jose, 2021).
+Although several mobile applications provide earthquake information and emergency notifications, many are intended for the general public and primarily focus on delivering hazard updates or official warnings. Few applications are specifically designed to support structured communication and coordination among school-based youth volunteer organizations during earthquake emergencies. Likewise, commonly used messaging applications do not provide an organized emergency reporting system that enables volunteer leaders to monitor the status of their members and coordinate emergency response efficiently. These limitations highlight the need for a communication system specifically designed for school-based youth volunteers.
+To address this gap, this study proposes the development of Ready Alert, a mobile application specifically designed to improve communication and coordination among selected youth volunteers at Polomolok National High School during earthquake emergencies. The application utilizes a hierarchical communication structure consisting of one Host, designated Youth Volunteer Leaders, and their assigned Members. It also incorporates a Tri-Alarm System, which enables designated volunteer leaders to immediately notify the Host and their assigned members when an earthquake is experienced. Through this structured communication process, volunteers who may not have personally felt a mild earthquake can be promptly informed, allowing them to perform appropriate safety procedures and remain updated about the emergency situation. In addition, the system enables volunteer leaders and the Host to monitor the emergency status of volunteer groups, improving communication and coordination throughout the organization.
+Ultimately, this study aims to strengthen earthquake preparedness among selected youth volunteers at Polomolok National High School by providing a dedicated communication platform for earthquake emergencies. Through timely notifications, organized emergency status reporting, and a structured communication hierarchy, Ready Alert seeks to enhance coordination among the Host, Youth Volunteer Leaders, and Members, enabling volunteers to respond more efficiently during earthquake emergencies and contributing to a safer and more organized school-based disaster response.
+
+OBJECTIVES OF THE STUDY
+‎‎ The main purpose of this study is to develop and evaluate ready alert, a mobile-based earthquake communication and preparedness system for selected youth volunteers at Polomolok National High School. Specifically, this study aims to:
+
+1. Develop the Ready Alert mobile application to improve communication and coordination among youth volunteers during earthquake emergencies.
+A. Design and develop a mobile application that sends real-time earthquake alerts and notifications.
+B. Develop a communication feature that enables the Host, Youth Volunteer Leaders, and Members to send and receive earthquake-related information.
+2. Implement the Ready Alert application among selected youth volunteers at Polomolok National High School.
+A. Enable Youth Volunteer Leaders to transmit Green, Yellow, and Red earthquake alerts to the Host and their assigned Members through the tri-alarm system.
+B. Provide youth volunteers with access to the application through their mobile devices to support communication and coordination during earthquake emergencies.
+3. Evaluate the Ready Alert mobile application among selected youth volunteers at Polomolok National High School.
+A. Assess the functionality of the application in transmitting earthquake alerts and supporting communication among users.
+B. Assess the accessibility of the application among selected youth volunteers.
+‎SCOPE AND DELIMITATION 
+This study aims to develop a mobile application called Ready Alert, designed to improve emergency preparedness during earthquake emergencies. The application features a Tri-Alarm System that uses three alert levels—Green, Yellow, and Red—to notify members and youth volunteers about the current emergency situation and provide timely information during an earthquake.
+The study focuses exclusively on earthquake emergencies. It does not cover other types of disasters, such as fires, floods, or other natural and man-made hazards. In addition, the application requires an internet connection to function and does not support offline operation, automatic emergency detection, or real-time integration with government emergency response agencies.
+The participants of this study are limited to selected youth volunteers at Polomolok National High School, particularly members of youth organizations such as the Red Cross Youth (RCY) and the Boy Scouts.
+Furthermore, the development, implementation, and evaluation of the Ready Alert application will be conducted exclusively at Polomolok National High School. The findings of this study are therefore limited to the selected participants and the research setting.
